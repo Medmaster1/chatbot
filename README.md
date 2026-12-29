@@ -30,6 +30,11 @@ Tutto in **HTML/CSS/JS puro** (app single-file), pubblicato su **GitHub Pages**.
 | TradingView | `tradingview.html` | Grafico avanzato real-time + ticker tape, analisi tecnica, info simbolo e calendario economico (widget free TradingView) su metalli, energia, indici, FX e crypto |
 | London Strategic Edge | `london-strategic-edge.html` | Market intelligence: dealer gamma exposure (GEX/DEX/VEX), muri call/put, gamma flip, IV/HV/VRP, options flow, narrativa GEX, screener universo e regime VIX. Ispirato a londonstrategicedge.com, dati reali **FlashAlpha** (`lab.flashalpha.com`, key nel browser) |
 
+### Programmi da terminale (non pubblicati sul sito)
+| Strumento | Cartella | Cosa fa |
+|---|---|---|
+| Paper trading Solana | [`terminale-solana/`](./terminale-solana/README.md) | 8 agenti in Python sui token appena lanciati, solo con soldi finti. Dati DexScreener e RugCheck, senza chiavi |
+
 ---
 
 ## Fonti dati (tutte free tier)
